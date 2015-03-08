@@ -1,1 +1,0 @@
-Here you will find step-by-step directions for using G2
